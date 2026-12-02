@@ -130,6 +130,8 @@ deployment:
         secretKeyRef:
           key: openai-apikey
           name: entry-api-config
+    spring.ai.openai.timeout:
+      value: 10m
     spring.cloud.aws.credentials.access-key:
       valueFrom:
         secretKeyRef:
