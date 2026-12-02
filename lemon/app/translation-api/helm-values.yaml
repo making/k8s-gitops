@@ -48,6 +48,8 @@ deployment:
       #!   secretKeyRef:
       #!     key: openai-chat-options-model
       #!     name: translation-config
+    spring.http.codecs.max-in-memory-size:
+      value: 16MB
     github.access-token:
       valueFrom:
         secretKeyRef:
