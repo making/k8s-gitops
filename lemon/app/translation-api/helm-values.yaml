@@ -35,13 +35,15 @@ deployment:
         secretKeyRef:
           key: openai-base-url
           name: translation-config
+    spring.ai.openai.timeout:
+      value: 10m
     spring.ai.openai.chat.completions-path:
       valueFrom:
         secretKeyRef:
           key: openai-chat-completions-path
           name: translation-config
     spring.ai.openai.chat.options.model:
-      value: DeepSeek-V4.1-Flash-1017
+      value: deepseek-v4.1-flash
       #! valueFrom:
       #!   secretKeyRef:
       #!     key: openai-chat-options-model
