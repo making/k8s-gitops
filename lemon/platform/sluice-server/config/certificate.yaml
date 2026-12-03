@@ -10,6 +10,7 @@ spec:
   dnsNames:
     - "*.apps.sluice.ik.am"
     - "*.synology.ik.am"
+    - "*.llm.ik.am"
     - "synology.ik.am"
   issuerRef:
     kind: ClusterIssuer
