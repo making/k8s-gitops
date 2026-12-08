@@ -240,6 +240,7 @@ spec:
           #@ for host in data.values.home.filtered_host:
           - #@ 'attributes["RequestHost"] == "{}" and attributes["ClientHost"] == "{}"'.format(host, data.values.home.ip)
           #@ end
+          - attributes["url.path"] == "/openid/v1/jwks"
           - IsMatch(attributes["RequestPath"], "/actuator.*")
           - IsMatch(attributes["RequestAddr"], "otlp.*")
           - IsMatch(attributes["RequestAddr"], "keycloak.*")
