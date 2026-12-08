@@ -60,6 +60,12 @@ spec:
           value: /mnt/certs-system/tls.crt
         - name: SLUICE_FLUME_TLS_KEY
           value: /mnt/certs-system/tls.key
+        - name: SLUICE_FLUME_OTLP_ENDPOINT
+          value: http://otel-collector.opentelemetry.svc.cluster.local:4318
+        - name: SLUICE_FLUME_OTLP_FORMAT
+          value: traefik-json
+        - name: SLUICE_FLUME_OTLP_KINDS
+          value: request,response
         #! TCP: the kubelet's gRPC probe speaks plaintext only
         readinessProbe:
           tcpSocket:
