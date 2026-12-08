@@ -227,6 +227,7 @@ spec:
           - attributes["http.route"] == "/readyz"
           - attributes["url.path"] == "/livez"
           - attributes["url.path"] == "/readyz"
+          - attributes["url.path"] == "/openid/v1/jwks"
           - attributes["user_agent.original"] == "kube-probe//"
           - attributes["user_agent"] == "Knative-Ingress-Probe"
           - IsMatch(attributes["user_agent"], "kube-probe/.*")
