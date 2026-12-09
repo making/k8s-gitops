@@ -209,6 +209,8 @@ spec:
           span:
           - IsMatch(attributes["url.full"], "/actuator.*")
           - IsMatch(attributes["url.path"], "/actuator.*")
+          - IsMatch(attributes["user_agent.original"], "^Better Uptime Bot")
+          - IsMatch(attributes["user_agent"], "^Better Uptime Bot")
           - IsMatch(attributes["upstream_cluster"], "grafana/.*")
           - IsMatch(attributes["upstream_cluster"], "tap-gui/.*")
           - IsMatch(attributes["upstream_cluster"], "raspberrypi/.*")
@@ -245,6 +247,8 @@ spec:
           - IsMatch(attributes["RequestAddr"], "otlp.*")
           - IsMatch(attributes["RequestAddr"], "keycloak.*")
           - IsMatch(attributes["RequestAddr"], "grafana.*")
+          - IsMatch(attributes["user_agent.original"], "^Better Uptime Bot")
+          - IsMatch(attributes["user_agent"], "^Better Uptime Bot")
           - IsMatch(resource.attributes["k8s.container.name"], ".*-minecraft") and (severity_text == "DEBUG" or severity_text == "TRACE")
       filter/vault_audit:
         error_mode: ignore
